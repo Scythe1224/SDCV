@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAI DRASHTI CABLE VISION - Broadband and cable television services in Surat, Gujarat.">
+  <title>SAI DRASHTI CABLE VISION | Broadband & Cable Services</title>
+  <style>
+    :root {
+      --navy: #10243a;
+      --blue: #1769aa;
+      --cyan: #20b7c9;
+      --ink: #1d2b3a;
+      --muted: #64748b;
+      --pale: #f2f7fb;
+      --white: #fff;
+      --line: #e2eaf1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    .topbar { background: var(--navy); color: #dce8f2; font-size: 13px; padding: 9px 5.5%; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 78px; padding: 0 5.5%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .logo { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: white; font-weight: 800; font-size: 17px; background: linear-gradient(135deg, var(--blue), var(--cyan)); box-shadow: 0 8px 20px #1769aa30; }
+    .brand-name { font-size: 16px; line-height: 1.2; font-weight: 800; letter-spacing: .2px; color: var(--navy); }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 1.3px; text-transform: uppercase; margin-top: 4px; }
+    nav { display: flex; gap: 28px; align-items: center; font-size: 14px; font-weight: 650; color: #42566b; }
+    nav a:hover { color: var(--blue); }
+    .nav-cta, .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 9px; padding: 12px 19px; background: var(--blue); color: white; font-weight: 700; border: 0; cursor: pointer; }
+    .nav-cta:hover, .btn:hover { background: #10558e; }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: white; border-radius: 8px; padding: 8px 12px; font-size: 20px; }
+    .hero { overflow: hidden; position: relative; background: radial-gradient(circle at 80% 20%, #1c8bbd 0, transparent 28%), linear-gradient(115deg, #0d2035 0%, #123c61 58%, #087f9c 100%); color: white; padding: 94px 5.5% 100px; }
+    .hero:after { content: ""; position: absolute; width: 470px; height: 470px; border: 1px solid #ffffff20; border-radius: 50%; right: 5%; top: 10%; box-shadow: 0 0 0 42px #ffffff08, 0 0 0 90px #ffffff06; }
+    .hero-inner { max-width: 1180px; margin: auto; position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 55px; }
+    .eyebrow { color: #80e8f0; text-transform: uppercase; font-weight: 800; letter-spacing: 2px; font-size: 12px; }
+    h1 { font-size: clamp(38px, 5vw, 62px); line-height: 1.08; margin: 16px 0 20px; letter-spacing: -1.8px; }
+    .hero p { color: #d7e8f4; max-width: 610px; font-size: 17px; margin: 0 0 30px; }
+    .hero-actions { display: flex; gap: 13px; flex-wrap: wrap; }
+    .btn-light { background: white; color: var(--navy); }
+    .btn-light:hover { background: #e8f4fa; }
+    .signal-art { min-height: 300px; display: grid; place-items: center; }
+    .signal-circle { width: min(310px, 80vw); aspect-ratio: 1; border: 1px solid #ffffff55; border-radius: 50%; display: grid; place-items: center; position: relative; background: #ffffff0b; box-shadow: 0 0 70px #20b7c944; }
+    .signal-circle:before, .signal-circle:after { content: ""; position: absolute; border: 1px solid #ffffff35; border-radius: 50%; inset: 24px; }
+    .signal-circle:after { inset: 52px; }
+    .signal-icon { font-size: 92px; filter: drop-shadow(0 12px 20px #0005); }
+    .signal-caption { position: absolute; bottom: 37px; font-size: 12px; letter-spacing: 2px; color: #bceef1; font-weight: 700; }
+    section { padding: 82px 5.5%; }
+    .container { max-width: 1180px; margin: auto; }
+    .section-kicker { color: var(--blue); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.8px; }
+    h2 { font-size: clamp(29px, 3.4vw, 42px); color: var(--navy); line-height: 1.15; margin: 10px 0 16px; letter-spacing: -.8px; }
+    .intro { max-width: 720px; color: var(--muted); font-size: 16px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .about-panel { background: var(--pale); border: 1px solid var(--line); border-radius: 20px; padding: 32px; }
+    .about-panel .big-mark { font-size: 48px; margin-bottom: 12px; }
+    .about-panel h3 { color: var(--navy); font-size: 22px; margin: 0 0 8px; }
+    .about-panel p { color: var(--muted); margin: 0; }
+    .services { background: var(--pale); }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+    .service-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 27px; transition: transform .2s, box-shadow .2s; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 14px 35px #173a5812; }
+    .service-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 13px; background: #e5f5fb; font-size: 24px; margin-bottom: 17px; }
+    .service-card h3 { color: var(--navy); margin: 0 0 8px; font-size: 18px; }
+    .service-card p { color: var(--muted); margin: 0; font-size: 14px; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 32px; }
+    .why-item { border-left: 3px solid var(--cyan); padding: 5px 0 5px 18px; }
+    .why-item h3 { margin: 0 0 6px; color: var(--navy); font-size: 17px; }
+    .why-item p { margin: 0; color: var(--muted); font-size: 14px; }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact .intro { color: #c2d3e1; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; margin-top: 32px; }
+    .contact-card { background: #ffffff0d; border: 1px solid #ffffff20; border-radius: 16px; padding: 26px; }
+    .contact-card h3 { margin: 0 0 14px; font-size: 19px; }
+    .contact-card p { color: #d2e0eb; margin: 8px 0; }
+    .contact-note { color: #9eb4c7; font-size: 12px; margin-top: 18px; }
+    footer { background: #091827; color: #9fb2c3; padding: 22px 5.5%; font-size: 13px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .nav { min-height: 68px; }
+      .menu-toggle { display: block; }
+      nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: white; border-bottom: 1px solid var(--line); padding: 18px 5.5% 24px; flex-direction: column; align-items: flex-start; gap: 18px; }
+      nav.open { display: flex; }
+      .hero { padding-top: 70px; }
+      .hero-inner, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .signal-art { min-height: 240px; }
+      .signal-circle { width: 230px; }
+      .service-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .topbar { font-size: 11px; }
+      .brand-name { font-size: 13px; }
+      .brand-sub { font-size: 9px; }
+      .logo { width: 40px; height: 40px; }
+      section { padding: 62px 6%; }
+      .hero { padding: 62px 6% 70px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .hero p { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>Broadband Internet & Cable Television Services</span>
+    <span>Surat, Gujarat, India</span>
+  </div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="SAI DRASHTI CABLE VISION home">
+        <div class="logo">SD</div>
+        <div>
+          <div class="brand-name">SAI DRASHTI CABLE VISION</div>
+          <div class="brand-sub">Broadband • Cable Services</div>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+      <nav>
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About Us</a>
+        <a href="#services" onclick="closeMenu()">Services</a>
+        <a href="#why-us" onclick="closeMenu()">Why Choose Us</a>
+        <a class="nav-cta" href="#contact" onclick="closeMenu()">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Stay connected. Stay entertained.</div>
+          <h1>Connectivity for your everyday life.</h1>
+          <p>SAI DRASHTI CABLE VISION is a broadband and cable service provider based in Surat, Gujarat, focused on bringing internet connectivity and television services closer to homes and customers.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#services">Explore Services</a>
+            <a class="btn" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="signal-art" aria-hidden="true">
+          <div class="signal-circle">
+            <div class="signal-icon">📡</div>
+            <div class="signal-caption">CONNECTED TO WHAT MATTERS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="section-kicker">About the company</div>
+          <h2>Bringing connectivity and entertainment closer to you.</h2>
+          <p class="intro">SAI DRASHTI CABLE VISION is a proprietorship business operating in the broadband and cable services sector. Based in Surat, Gujarat, the company aims to serve the connectivity and entertainment needs of its customers through broadband internet and cable television services.</p>
+          <p class="intro">We believe that dependable connectivity plays an important role in modern life — helping people work, learn, communicate and enjoy their favourite entertainment.</p>
+        </div>
+        <div class="about-panel">
+          <div class="big-mark">🌐</div>
+          <h3>Our focus</h3>
+          <p>To make everyday digital connectivity and television entertainment accessible to the communities we serve, with a customer-focused approach.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-kicker">What we offer</div>
+        <h2>Our Services</h2>
+        <p class="intro">Connectivity and entertainment solutions for residential and local customer requirements.</p>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">📶</div>
+            <h3>Broadband Internet</h3>
+            <p>Internet connectivity for everyday browsing, communication, online learning, work and entertainment.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">📺</div>
+            <h3>Cable Television</h3>
+            <p>Cable television services that bring a range of entertainment and viewing options to customers.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🛠️</div>
+            <h3>Customer Support</h3>
+            <p>Assistance for service-related queries and support needs. Contact us using the details shared on this website.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us">
+      <div class="container">
+        <div class="section-kicker">Our approach</div>
+        <h2>Focused on serving our customers</h2>
+        <p class="intro">We understand that internet and television services are part of everyday life. Our approach is centred on customer needs and service assistance.</p>
+        <div class="why-grid">
+          <div class="why-item">
+            <h3>Customer-focused service</h3>
+            <p>We value customer requirements and aim to provide helpful service assistance.</p>
+          </div>
+          <div class="why-item">
+            <h3>Everyday connectivity</h3>
+            <p>Broadband services for the digital activities people rely on every day.</p>
+          </div>
+          <div class="why-item">
+            <h3>Local presence</h3>
+            <p>Operating from Surat, Gujarat, with a focus on the customers and communities we serve.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-kicker" style="color:#80e8f0">Contact information</div>
+        <h2>Let's get you connected.</h2>
+        <p class="intro">For broadband or cable service enquiries, please contact SAI DRASHTI CABLE VISION.</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Business Address</h3>
+            <p>423, Aashirwad Vill Bunglow,<br>New City Light, Surat,<br>Gujarat – 395017, India</p>
+            <p><strong>Business Name:</strong> SAI DRASHTI CABLE VISION</p>
+            <p><strong>Legal Name:</strong> SAGAR GANESHBHAI SAWANT</p>
+          </div>
+          <div class="contact-card">
+            <h3>Business Details</h3>
+            <p><strong>Business Type:</strong> Proprietorship</p>
+            <p><strong>Industry:</strong> Broadband & Cable Services</p>
+            <p><strong>GSTIN:</strong> 24DZSPS0375E1Z1</p>
+            <p class="contact-note">Phone number, email address and service enquiry details can be added here once confirmed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> SAI DRASHTI CABLE VISION. All rights reserved.</span>
+    <span>Surat, Gujarat, India</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function closeMenu() { document.querySelector('nav').classList.remove('open'); }
+  </script>
+</body>
+</html>
