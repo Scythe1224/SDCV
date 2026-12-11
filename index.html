@@ -77,6 +77,7 @@
     .contact-card p { color: #d2e0eb; margin: 8px 0; }
     .contact-note { color: #9eb4c7; font-size: 12px; margin-top: 18px; }
     footer { background: #091827; color: #9fb2c3; padding: 22px 5.5%; font-size: 13px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    footer a { color: #d7e8f4; }
     @media (max-width: 800px) {
       .nav { min-height: 68px; }
       .menu-toggle { display: block; }
@@ -122,6 +123,7 @@
         <a href="#about" onclick="closeMenu()">About Us</a>
         <a href="#services" onclick="closeMenu()">Services</a>
         <a href="#why-us" onclick="closeMenu()">Why Choose Us</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
         <a class="nav-cta" href="#contact" onclick="closeMenu()">Contact Us</a>
       </nav>
     </div>
@@ -218,18 +220,15 @@
         <p class="intro">For broadband or cable service enquiries, please contact SAI DRASHTI CABLE VISION.</p>
         <div class="contact-grid">
           <div class="contact-card">
-            <h3>Business Address</h3>
-            <p>423, Aashirwad Vill Bunglow,<br>New City Light, Surat,<br>Gujarat – 395017, India</p>
-            <p><strong>Business Name:</strong> SAI DRASHTI CABLE VISION</p>
-            <p><strong>Legal Name:</strong> SAGAR GANESHBHAI SAWANT</p>
+            <h3>SAI DRASHTI CABLE VISION</h3>
+            <p>Broadband Internet &amp; Cable Television Services</p>
+            <p class="contact-note">For service availability, plans, installation and support enquiries, please contact our team using the contact details provided by your local service representative.</p>
           </div>
           <div class="contact-card">
-            <h3>Business Details</h3>
-            <p><strong>Business Type:</strong> Proprietorship</p>
-            <p><strong>Industry:</strong> Broadband & Cable Services</p>
-            <p><strong>GSTIN:</strong> 24DZSPS0375E1Z1</p>
-            <p class="contact-note">Phone number, email address and service enquiry details can be added here once confirmed.</p>
-          </div>
+            <h3>Service Enquiries</h3>
+            <p>Looking for broadband internet or cable television services?</p>
+            <p>Get in touch with SAI DRASHTI CABLE VISION for information about service availability and subscription options in your area.</p>
+          </div>          </div>
         </div>
       </div>
     </section>
@@ -237,7 +236,7 @@
 
   <footer>
     <span>© <span id="year"></span> SAI DRASHTI CABLE VISION. All rights reserved.</span>
-    <span>Surat, Gujarat, India</span>
+    <span><a href="terms.html">Terms &amp; Conditions</a></span>
   </footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
